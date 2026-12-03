@@ -80,6 +80,12 @@ projeto que você quer analisar (o caminho é lido pelo backend, que
 roda na sua máquina — por isso funciona com caminhos tipo
 `C:\Users\Saullo\AndroidStudioProjects\App_ElaMais`).
 
+## 4. Start Completo
+
+```bash
+Executar o start.bat
+```
+
 ## Estrutura
 
 ```text
